@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        button {
+            transition: 3s;
+            padding: 30px;
+            font-size: 40px;
+            margin: 20px;
+            color: blueviolet;
+            background-color: black;
+            border-radius: 20px;
+        }
+
+        .runs {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+        }
+
+        button:hover {
+            box-shadow: 0 0 15px #00f;
+            color: rgb(146, 17, 17);
+        }
+
+        .rshow {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 30px;
+            gap: 0px;
+        }
+
+        .show {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-decoration: column;
+
+        }
+        .pic{
+            display:flex;
+            align-items: center;
+            justify-content: center;
+            height: 500px;
+            width: 100%;
+        }
+    </style>
+</head>
+
+<body>
+    <script>
+        let run = 0;
+        let ball = 0;
+        let over = 0;
+        let rball = 0;
+        (ball % 6 == 0 && ball != 0) ? (++over) : (over);
+    </script>
+    <div class="runs">
+
+        <button onclick="(run=run+0);ball++; (ball%6==0) ? (++over) : (over); console.log(`total run ${run}`)"> 0 run
+        </button>
+        <button onclick="(run=run+1);ball++; (ball%6==0) ? (++over) : (over); console.log(`total run ${run}`)"> 1 run
+        </button>
+        <button onclick="(run=run+2);ball++; (ball%6==0) ? (++over) : (over); console.log(`total run ${run}`)"> 2 run
+        </button>
+        <button onclick="(run=run+4);ball++; (ball%6==0) ? (++over) : (over); console.log(`total run ${run}`)"> 4 run
+        </button>
+        <button onclick="(run=run+6);ball++; (ball%6==0) ? (++over) : (over); console.log(`total run ${run}`)"> 6 run
+        </button>
+
+    </div>
+
+
+    <div class="show">
+        <button onclick=" console.log('run rate:',run/over);">run rate</button>
+        <button onclick="console.log(`total Over ${over}`)">Total over</button>
+        <button onclick="console.log(`total ball ${ball}`);"> Total ball </button>
+
+
+    </div>
+    <div class="rshow">
+
+        <button onclick="rball=120-ball;console.log(`Remaining balls are ${rball}`)">Remaing Ball</button>
+
+        <button onclick="rover=20-over;console.log(`Remaining Overs are ${rover}`)">Remaing Over</button>
+
+    </div>
+     <div class="pic">
+    <img src="https://www.shutterstock.com/image-photo/generate-image-background-inspired-by-260nw-2600406045.jpg" alt="">
+</div>
+
+</body>
+
+</html>
